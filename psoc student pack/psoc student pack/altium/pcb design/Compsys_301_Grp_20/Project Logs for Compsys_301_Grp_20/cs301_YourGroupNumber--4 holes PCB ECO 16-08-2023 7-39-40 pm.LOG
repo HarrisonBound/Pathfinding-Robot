@@ -1,0 +1,7 @@
+Removed Pin From Net: NetName=NetC4_2 Pin=U1-5
+Removed Pin From Net: NetName=NetR3_2 Pin=U1-6
+Removed Pin From Net: NetName=NetR4_2 Pin=U1-7
+Added Pin To Net: NetName=NetC4_2 Pin=U1-12
+Added Pin To Net: NetName=NetR3_2 Pin=U1-13
+Added Pin To Net: NetName=NetR4_2 Pin=U1-14
+Added Room: Name=cs301_YourGroupNumber---------------

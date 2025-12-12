@@ -1,0 +1,587 @@
+ARM GAS  C:\Users\pgoe855\AppData\Local\Temp\cc0CcDjM.s 			page 1
+
+
+   1              		.syntax unified
+   2              		.cpu cortex-m3
+   3              		.fpu softvfp
+   4              		.eabi_attribute 20, 1
+   5              		.eabi_attribute 21, 1
+   6              		.eabi_attribute 23, 3
+   7              		.eabi_attribute 24, 1
+   8              		.eabi_attribute 25, 1
+   9              		.eabi_attribute 26, 1
+  10              		.eabi_attribute 30, 6
+  11              		.eabi_attribute 34, 1
+  12              		.eabi_attribute 18, 4
+  13              		.thumb
+  14              		.syntax unified
+  15              		.file	"map.c"
+  16              		.text
+  17              	.Ltext0:
+  18              		.cfi_sections	.debug_frame
+  19              		.global	map
+  20              		.data
+  21              		.align	2
+  22              		.type	map, %object
+  23              		.size	map, 285
+  24              	map:
+  25 0000 01       		.byte	1
+  26 0001 01       		.byte	1
+  27 0002 01       		.byte	1
+  28 0003 01       		.byte	1
+  29 0004 01       		.byte	1
+  30 0005 01       		.byte	1
+  31 0006 01       		.byte	1
+  32 0007 01       		.byte	1
+  33 0008 01       		.byte	1
+  34 0009 01       		.byte	1
+  35 000a 01       		.byte	1
+  36 000b 01       		.byte	1
+  37 000c 01       		.byte	1
+  38 000d 01       		.byte	1
+  39 000e 01       		.byte	1
+  40 000f 01       		.byte	1
+  41 0010 01       		.byte	1
+  42 0011 01       		.byte	1
+  43 0012 01       		.byte	1
+  44 0013 01       		.byte	1
+  45 0014 00       		.byte	0
+  46 0015 01       		.byte	1
+  47 0016 00       		.byte	0
+  48 0017 00       		.byte	0
+  49 0018 00       		.byte	0
+  50 0019 00       		.byte	0
+  51 001a 00       		.byte	0
+  52 001b 00       		.byte	0
+  53 001c 00       		.byte	0
+  54 001d 00       		.byte	0
+  55 001e 00       		.byte	0
+  56 001f 00       		.byte	0
+  57 0020 00       		.byte	0
+ARM GAS  C:\Users\pgoe855\AppData\Local\Temp\cc0CcDjM.s 			page 2
+
+
+  58 0021 00       		.byte	0
+  59 0022 00       		.byte	0
+  60 0023 00       		.byte	0
+  61 0024 00       		.byte	0
+  62 0025 01       		.byte	1
+  63 0026 01       		.byte	1
+  64 0027 00       		.byte	0
+  65 0028 01       		.byte	1
+  66 0029 00       		.byte	0
+  67 002a 01       		.byte	1
+  68 002b 01       		.byte	1
+  69 002c 01       		.byte	1
+  70 002d 01       		.byte	1
+  71 002e 01       		.byte	1
+  72 002f 00       		.byte	0
+  73 0030 01       		.byte	1
+  74 0031 01       		.byte	1
+  75 0032 01       		.byte	1
+  76 0033 00       		.byte	0
+  77 0034 01       		.byte	1
+  78 0035 01       		.byte	1
+  79 0036 01       		.byte	1
+  80 0037 00       		.byte	0
+  81 0038 01       		.byte	1
+  82 0039 01       		.byte	1
+  83 003a 00       		.byte	0
+  84 003b 00       		.byte	0
+  85 003c 00       		.byte	0
+  86 003d 01       		.byte	1
+  87 003e 00       		.byte	0
+  88 003f 00       		.byte	0
+  89 0040 00       		.byte	0
+  90 0041 01       		.byte	1
+  91 0042 00       		.byte	0
+  92 0043 00       		.byte	0
+  93 0044 00       		.byte	0
+  94 0045 00       		.byte	0
+  95 0046 00       		.byte	0
+  96 0047 00       		.byte	0
+  97 0048 00       		.byte	0
+  98 0049 01       		.byte	1
+  99 004a 00       		.byte	0
+ 100 004b 01       		.byte	1
+ 101 004c 01       		.byte	1
+ 102 004d 01       		.byte	1
+ 103 004e 01       		.byte	1
+ 104 004f 00       		.byte	0
+ 105 0050 01       		.byte	1
+ 106 0051 00       		.byte	0
+ 107 0052 01       		.byte	1
+ 108 0053 00       		.byte	0
+ 109 0054 01       		.byte	1
+ 110 0055 01       		.byte	1
+ 111 0056 01       		.byte	1
+ 112 0057 00       		.byte	0
+ 113 0058 01       		.byte	1
+ 114 0059 00       		.byte	0
+ARM GAS  C:\Users\pgoe855\AppData\Local\Temp\cc0CcDjM.s 			page 3
+
+
+ 115 005a 01       		.byte	1
+ 116 005b 01       		.byte	1
+ 117 005c 01       		.byte	1
+ 118 005d 00       		.byte	0
+ 119 005e 01       		.byte	1
+ 120 005f 01       		.byte	1
+ 121 0060 00       		.byte	0
+ 122 0061 00       		.byte	0
+ 123 0062 00       		.byte	0
+ 124 0063 01       		.byte	1
+ 125 0064 00       		.byte	0
+ 126 0065 01       		.byte	1
+ 127 0066 00       		.byte	0
+ 128 0067 00       		.byte	0
+ 129 0068 00       		.byte	0
+ 130 0069 01       		.byte	1
+ 131 006a 00       		.byte	0
+ 132 006b 01       		.byte	1
+ 133 006c 00       		.byte	0
+ 134 006d 00       		.byte	0
+ 135 006e 00       		.byte	0
+ 136 006f 00       		.byte	0
+ 137 0070 00       		.byte	0
+ 138 0071 01       		.byte	1
+ 139 0072 01       		.byte	1
+ 140 0073 00       		.byte	0
+ 141 0074 01       		.byte	1
+ 142 0075 01       		.byte	1
+ 143 0076 01       		.byte	1
+ 144 0077 00       		.byte	0
+ 145 0078 01       		.byte	1
+ 146 0079 00       		.byte	0
+ 147 007a 01       		.byte	1
+ 148 007b 00       		.byte	0
+ 149 007c 01       		.byte	1
+ 150 007d 00       		.byte	0
+ 151 007e 01       		.byte	1
+ 152 007f 00       		.byte	0
+ 153 0080 01       		.byte	1
+ 154 0081 01       		.byte	1
+ 155 0082 01       		.byte	1
+ 156 0083 00       		.byte	0
+ 157 0084 01       		.byte	1
+ 158 0085 01       		.byte	1
+ 159 0086 00       		.byte	0
+ 160 0087 01       		.byte	1
+ 161 0088 00       		.byte	0
+ 162 0089 01       		.byte	1
+ 163 008a 00       		.byte	0
+ 164 008b 00       		.byte	0
+ 165 008c 00       		.byte	0
+ 166 008d 01       		.byte	1
+ 167 008e 00       		.byte	0
+ 168 008f 01       		.byte	1
+ 169 0090 00       		.byte	0
+ 170 0091 01       		.byte	1
+ 171 0092 00       		.byte	0
+ARM GAS  C:\Users\pgoe855\AppData\Local\Temp\cc0CcDjM.s 			page 4
+
+
+ 172 0093 01       		.byte	1
+ 173 0094 00       		.byte	0
+ 174 0095 00       		.byte	0
+ 175 0096 00       		.byte	0
+ 176 0097 01       		.byte	1
+ 177 0098 01       		.byte	1
+ 178 0099 00       		.byte	0
+ 179 009a 01       		.byte	1
+ 180 009b 00       		.byte	0
+ 181 009c 01       		.byte	1
+ 182 009d 00       		.byte	0
+ 183 009e 01       		.byte	1
+ 184 009f 01       		.byte	1
+ 185 00a0 01       		.byte	1
+ 186 00a1 00       		.byte	0
+ 187 00a2 01       		.byte	1
+ 188 00a3 00       		.byte	0
+ 189 00a4 01       		.byte	1
+ 190 00a5 00       		.byte	0
+ 191 00a6 01       		.byte	1
+ 192 00a7 00       		.byte	0
+ 193 00a8 01       		.byte	1
+ 194 00a9 01       		.byte	1
+ 195 00aa 01       		.byte	1
+ 196 00ab 01       		.byte	1
+ 197 00ac 00       		.byte	0
+ 198 00ad 00       		.byte	0
+ 199 00ae 00       		.byte	0
+ 200 00af 01       		.byte	1
+ 201 00b0 00       		.byte	0
+ 202 00b1 01       		.byte	1
+ 203 00b2 00       		.byte	0
+ 204 00b3 00       		.byte	0
+ 205 00b4 00       		.byte	0
+ 206 00b5 01       		.byte	1
+ 207 00b6 00       		.byte	0
+ 208 00b7 00       		.byte	0
+ 209 00b8 00       		.byte	0
+ 210 00b9 01       		.byte	1
+ 211 00ba 00       		.byte	0
+ 212 00bb 00       		.byte	0
+ 213 00bc 00       		.byte	0
+ 214 00bd 01       		.byte	1
+ 215 00be 01       		.byte	1
+ 216 00bf 01       		.byte	1
+ 217 00c0 01       		.byte	1
+ 218 00c1 00       		.byte	0
+ 219 00c2 01       		.byte	1
+ 220 00c3 00       		.byte	0
+ 221 00c4 01       		.byte	1
+ 222 00c5 01       		.byte	1
+ 223 00c6 01       		.byte	1
+ 224 00c7 01       		.byte	1
+ 225 00c8 01       		.byte	1
+ 226 00c9 01       		.byte	1
+ 227 00ca 01       		.byte	1
+ 228 00cb 01       		.byte	1
+ARM GAS  C:\Users\pgoe855\AppData\Local\Temp\cc0CcDjM.s 			page 5
+
+
+ 229 00cc 01       		.byte	1
+ 230 00cd 01       		.byte	1
+ 231 00ce 01       		.byte	1
+ 232 00cf 00       		.byte	0
+ 233 00d0 01       		.byte	1
+ 234 00d1 01       		.byte	1
+ 235 00d2 00       		.byte	0
+ 236 00d3 00       		.byte	0
+ 237 00d4 00       		.byte	0
+ 238 00d5 00       		.byte	0
+ 239 00d6 00       		.byte	0
+ 240 00d7 00       		.byte	0
+ 241 00d8 00       		.byte	0
+ 242 00d9 00       		.byte	0
+ 243 00da 00       		.byte	0
+ 244 00db 00       		.byte	0
+ 245 00dc 00       		.byte	0
+ 246 00dd 00       		.byte	0
+ 247 00de 00       		.byte	0
+ 248 00df 00       		.byte	0
+ 249 00e0 00       		.byte	0
+ 250 00e1 00       		.byte	0
+ 251 00e2 00       		.byte	0
+ 252 00e3 01       		.byte	1
+ 253 00e4 01       		.byte	1
+ 254 00e5 00       		.byte	0
+ 255 00e6 01       		.byte	1
+ 256 00e7 01       		.byte	1
+ 257 00e8 01       		.byte	1
+ 258 00e9 01       		.byte	1
+ 259 00ea 01       		.byte	1
+ 260 00eb 01       		.byte	1
+ 261 00ec 01       		.byte	1
+ 262 00ed 01       		.byte	1
+ 263 00ee 01       		.byte	1
+ 264 00ef 01       		.byte	1
+ 265 00f0 01       		.byte	1
+ 266 00f1 00       		.byte	0
+ 267 00f2 01       		.byte	1
+ 268 00f3 01       		.byte	1
+ 269 00f4 01       		.byte	1
+ 270 00f5 01       		.byte	1
+ 271 00f6 01       		.byte	1
+ 272 00f7 01       		.byte	1
+ 273 00f8 00       		.byte	0
+ 274 00f9 00       		.byte	0
+ 275 00fa 00       		.byte	0
+ 276 00fb 00       		.byte	0
+ 277 00fc 00       		.byte	0
+ 278 00fd 00       		.byte	0
+ 279 00fe 00       		.byte	0
+ 280 00ff 01       		.byte	1
+ 281 0100 00       		.byte	0
+ 282 0101 00       		.byte	0
+ 283 0102 00       		.byte	0
+ 284 0103 00       		.byte	0
+ 285 0104 00       		.byte	0
+ARM GAS  C:\Users\pgoe855\AppData\Local\Temp\cc0CcDjM.s 			page 6
+
+
+ 286 0105 00       		.byte	0
+ 287 0106 00       		.byte	0
+ 288 0107 00       		.byte	0
+ 289 0108 00       		.byte	0
+ 290 0109 01       		.byte	1
+ 291 010a 01       		.byte	1
+ 292 010b 01       		.byte	1
+ 293 010c 01       		.byte	1
+ 294 010d 01       		.byte	1
+ 295 010e 01       		.byte	1
+ 296 010f 01       		.byte	1
+ 297 0110 01       		.byte	1
+ 298 0111 01       		.byte	1
+ 299 0112 01       		.byte	1
+ 300 0113 01       		.byte	1
+ 301 0114 01       		.byte	1
+ 302 0115 01       		.byte	1
+ 303 0116 01       		.byte	1
+ 304 0117 01       		.byte	1
+ 305 0118 01       		.byte	1
+ 306 0119 01       		.byte	1
+ 307 011a 01       		.byte	1
+ 308 011b 01       		.byte	1
+ 309 011c 01       		.byte	1
+ 310              		.global	start_pos
+ 311 011d 000000   		.align	2
+ 312              		.type	start_pos, %object
+ 313              		.size	start_pos, 2
+ 314              	start_pos:
+ 315 0120 01       		.byte	1
+ 316 0121 0D       		.byte	13
+ 317              		.global	food_list
+ 318 0122 0000     		.align	2
+ 319              		.type	food_list, %object
+ 320              		.size	food_list, 10
+ 321              	food_list:
+ 322 0124 01       		.byte	1
+ 323 0125 09       		.byte	9
+ 324 0126 0B       		.byte	11
+ 325 0127 05       		.byte	5
+ 326 0128 07       		.byte	7
+ 327 0129 01       		.byte	1
+ 328 012a 01       		.byte	1
+ 329 012b 09       		.byte	9
+ 330 012c 11       		.byte	17
+ 331 012d 0D       		.byte	13
+ 332              		.text
+ 333              	.Letext0:
+ 334              		.file 1 "map.c"
+ 335              		.section	.debug_info,"",%progbits
+ 336              	.Ldebug_info0:
+ 337 0000 97000000 		.4byte	0x97
+ 338 0004 0400     		.2byte	0x4
+ 339 0006 00000000 		.4byte	.Ldebug_abbrev0
+ 340 000a 04       		.byte	0x4
+ 341 000b 01       		.uleb128 0x1
+ 342 000c 8F000000 		.4byte	.LASF4
+ARM GAS  C:\Users\pgoe855\AppData\Local\Temp\cc0CcDjM.s 			page 7
+
+
+ 343 0010 0C       		.byte	0xc
+ 344 0011 17000000 		.4byte	.LASF5
+ 345 0015 1D000000 		.4byte	.LASF6
+ 346 0019 00000000 		.4byte	.Ldebug_line0
+ 347 001d 02       		.uleb128 0x2
+ 348 001e 3A000000 		.4byte	0x3a
+ 349 0022 33000000 		.4byte	0x33
+ 350 0026 03       		.uleb128 0x3
+ 351 0027 33000000 		.4byte	0x33
+ 352 002b 0E       		.byte	0xe
+ 353 002c 03       		.uleb128 0x3
+ 354 002d 33000000 		.4byte	0x33
+ 355 0031 12       		.byte	0x12
+ 356 0032 00       		.byte	0
+ 357 0033 04       		.uleb128 0x4
+ 358 0034 04       		.byte	0x4
+ 359 0035 07       		.byte	0x7
+ 360 0036 0E000000 		.4byte	.LASF0
+ 361 003a 04       		.uleb128 0x4
+ 362 003b 01       		.byte	0x1
+ 363 003c 08       		.byte	0x8
+ 364 003d 00000000 		.4byte	.LASF1
+ 365 0041 05       		.uleb128 0x5
+ 366 0042 6D617000 		.ascii	"map\000"
+ 367 0046 01       		.byte	0x1
+ 368 0047 10       		.byte	0x10
+ 369 0048 1D000000 		.4byte	0x1d
+ 370 004c 05       		.uleb128 0x5
+ 371 004d 03       		.byte	0x3
+ 372 004e 00000000 		.4byte	map
+ 373 0052 02       		.uleb128 0x2
+ 374 0053 3A000000 		.4byte	0x3a
+ 375 0057 62000000 		.4byte	0x62
+ 376 005b 03       		.uleb128 0x3
+ 377 005c 33000000 		.4byte	0x33
+ 378 0060 01       		.byte	0x1
+ 379 0061 00       		.byte	0
+ 380 0062 06       		.uleb128 0x6
+ 381 0063 1D010000 		.4byte	.LASF2
+ 382 0067 01       		.byte	0x1
+ 383 0068 21       		.byte	0x21
+ 384 0069 52000000 		.4byte	0x52
+ 385 006d 05       		.uleb128 0x5
+ 386 006e 03       		.byte	0x3
+ 387 006f 00000000 		.4byte	start_pos
+ 388 0073 02       		.uleb128 0x2
+ 389 0074 3A000000 		.4byte	0x3a
+ 390 0078 89000000 		.4byte	0x89
+ 391 007c 03       		.uleb128 0x3
+ 392 007d 33000000 		.4byte	0x33
+ 393 0081 04       		.byte	0x4
+ 394 0082 03       		.uleb128 0x3
+ 395 0083 33000000 		.4byte	0x33
+ 396 0087 01       		.byte	0x1
+ 397 0088 00       		.byte	0
+ 398 0089 06       		.uleb128 0x6
+ 399 008a 27010000 		.4byte	.LASF3
+ARM GAS  C:\Users\pgoe855\AppData\Local\Temp\cc0CcDjM.s 			page 8
+
+
+ 400 008e 01       		.byte	0x1
+ 401 008f 22       		.byte	0x22
+ 402 0090 73000000 		.4byte	0x73
+ 403 0094 05       		.uleb128 0x5
+ 404 0095 03       		.byte	0x3
+ 405 0096 00000000 		.4byte	food_list
+ 406 009a 00       		.byte	0
+ 407              		.section	.debug_abbrev,"",%progbits
+ 408              	.Ldebug_abbrev0:
+ 409 0000 01       		.uleb128 0x1
+ 410 0001 11       		.uleb128 0x11
+ 411 0002 01       		.byte	0x1
+ 412 0003 25       		.uleb128 0x25
+ 413 0004 0E       		.uleb128 0xe
+ 414 0005 13       		.uleb128 0x13
+ 415 0006 0B       		.uleb128 0xb
+ 416 0007 03       		.uleb128 0x3
+ 417 0008 0E       		.uleb128 0xe
+ 418 0009 1B       		.uleb128 0x1b
+ 419 000a 0E       		.uleb128 0xe
+ 420 000b 10       		.uleb128 0x10
+ 421 000c 17       		.uleb128 0x17
+ 422 000d 00       		.byte	0
+ 423 000e 00       		.byte	0
+ 424 000f 02       		.uleb128 0x2
+ 425 0010 01       		.uleb128 0x1
+ 426 0011 01       		.byte	0x1
+ 427 0012 49       		.uleb128 0x49
+ 428 0013 13       		.uleb128 0x13
+ 429 0014 01       		.uleb128 0x1
+ 430 0015 13       		.uleb128 0x13
+ 431 0016 00       		.byte	0
+ 432 0017 00       		.byte	0
+ 433 0018 03       		.uleb128 0x3
+ 434 0019 21       		.uleb128 0x21
+ 435 001a 00       		.byte	0
+ 436 001b 49       		.uleb128 0x49
+ 437 001c 13       		.uleb128 0x13
+ 438 001d 2F       		.uleb128 0x2f
+ 439 001e 0B       		.uleb128 0xb
+ 440 001f 00       		.byte	0
+ 441 0020 00       		.byte	0
+ 442 0021 04       		.uleb128 0x4
+ 443 0022 24       		.uleb128 0x24
+ 444 0023 00       		.byte	0
+ 445 0024 0B       		.uleb128 0xb
+ 446 0025 0B       		.uleb128 0xb
+ 447 0026 3E       		.uleb128 0x3e
+ 448 0027 0B       		.uleb128 0xb
+ 449 0028 03       		.uleb128 0x3
+ 450 0029 0E       		.uleb128 0xe
+ 451 002a 00       		.byte	0
+ 452 002b 00       		.byte	0
+ 453 002c 05       		.uleb128 0x5
+ 454 002d 34       		.uleb128 0x34
+ 455 002e 00       		.byte	0
+ 456 002f 03       		.uleb128 0x3
+ARM GAS  C:\Users\pgoe855\AppData\Local\Temp\cc0CcDjM.s 			page 9
+
+
+ 457 0030 08       		.uleb128 0x8
+ 458 0031 3A       		.uleb128 0x3a
+ 459 0032 0B       		.uleb128 0xb
+ 460 0033 3B       		.uleb128 0x3b
+ 461 0034 0B       		.uleb128 0xb
+ 462 0035 49       		.uleb128 0x49
+ 463 0036 13       		.uleb128 0x13
+ 464 0037 3F       		.uleb128 0x3f
+ 465 0038 19       		.uleb128 0x19
+ 466 0039 02       		.uleb128 0x2
+ 467 003a 18       		.uleb128 0x18
+ 468 003b 00       		.byte	0
+ 469 003c 00       		.byte	0
+ 470 003d 06       		.uleb128 0x6
+ 471 003e 34       		.uleb128 0x34
+ 472 003f 00       		.byte	0
+ 473 0040 03       		.uleb128 0x3
+ 474 0041 0E       		.uleb128 0xe
+ 475 0042 3A       		.uleb128 0x3a
+ 476 0043 0B       		.uleb128 0xb
+ 477 0044 3B       		.uleb128 0x3b
+ 478 0045 0B       		.uleb128 0xb
+ 479 0046 49       		.uleb128 0x49
+ 480 0047 13       		.uleb128 0x13
+ 481 0048 3F       		.uleb128 0x3f
+ 482 0049 19       		.uleb128 0x19
+ 483 004a 02       		.uleb128 0x2
+ 484 004b 18       		.uleb128 0x18
+ 485 004c 00       		.byte	0
+ 486 004d 00       		.byte	0
+ 487 004e 00       		.byte	0
+ 488              		.section	.debug_aranges,"",%progbits
+ 489 0000 14000000 		.4byte	0x14
+ 490 0004 0200     		.2byte	0x2
+ 491 0006 00000000 		.4byte	.Ldebug_info0
+ 492 000a 04       		.byte	0x4
+ 493 000b 00       		.byte	0
+ 494 000c 0000     		.2byte	0
+ 495 000e 0000     		.2byte	0
+ 496 0010 00000000 		.4byte	0
+ 497 0014 00000000 		.4byte	0
+ 498              		.section	.debug_line,"",%progbits
+ 499              	.Ldebug_line0:
+ 500 0000 22000000 		.section	.debug_str,"MS",%progbits,1
+ 500      02001C00 
+ 500      00000201 
+ 500      FB0E0D00 
+ 500      01010101 
+ 501              	.LASF1:
+ 502 0000 756E7369 		.ascii	"unsigned char\000"
+ 502      676E6564 
+ 502      20636861 
+ 502      7200
+ 503              	.LASF0:
+ 504 000e 73697A65 		.ascii	"sizetype\000"
+ 504      74797065 
+ 504      00
+ARM GAS  C:\Users\pgoe855\AppData\Local\Temp\cc0CcDjM.s 			page 10
+
+
+ 505              	.LASF5:
+ 506 0017 6D61702E 		.ascii	"map.c\000"
+ 506      6300
+ 507              	.LASF6:
+ 508 001d 433A5C55 		.ascii	"C:\\Users\\pgoe855\\Documents\\GitHub\\COMPSYS301\\"
+ 508      73657273 
+ 508      5C70676F 
+ 508      65383535 
+ 508      5C446F63 
+ 509 004a 70736F63 		.ascii	"psoc student pack\\psoc student pack\\psoc_code_bas"
+ 509      20737475 
+ 509      64656E74 
+ 509      20706163 
+ 509      6B5C7073 
+ 510 007b 655C4353 		.ascii	"e\\CS301_Class.cydsn\000"
+ 510      3330315F 
+ 510      436C6173 
+ 510      732E6379 
+ 510      64736E00 
+ 511              	.LASF4:
+ 512 008f 474E5520 		.ascii	"GNU C11 5.4.1 20160609 (release) [ARM/embedded-5-br"
+ 512      43313120 
+ 512      352E342E 
+ 512      31203230 
+ 512      31363036 
+ 513 00c2 616E6368 		.ascii	"anch revision 237715] -mcpu=cortex-m3 -mthumb -g -O"
+ 513      20726576 
+ 513      6973696F 
+ 513      6E203233 
+ 513      37373135 
+ 514 00f5 30202D66 		.ascii	"0 -ffunction-sections -ffat-lto-objects\000"
+ 514      66756E63 
+ 514      74696F6E 
+ 514      2D736563 
+ 514      74696F6E 
+ 515              	.LASF2:
+ 516 011d 73746172 		.ascii	"start_pos\000"
+ 516      745F706F 
+ 516      7300
+ 517              	.LASF3:
+ 518 0127 666F6F64 		.ascii	"food_list\000"
+ 518      5F6C6973 
+ 518      7400
+ 519              		.ident	"GCC: (GNU Tools for ARM Embedded Processors) 5.4.1 20160609 (release) [ARM/embedded-5-bran

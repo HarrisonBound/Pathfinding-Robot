@@ -1,0 +1,4 @@
+Removed Pin From Net: NetName=M2_QA Pin=P12-5
+Removed Pin From Net: NetName=M2_QB Pin=P12-6
+Added Pin To Net: NetName=M2_QB Pin=P12-5
+Added Pin To Net: NetName=M2_QA Pin=P12-6

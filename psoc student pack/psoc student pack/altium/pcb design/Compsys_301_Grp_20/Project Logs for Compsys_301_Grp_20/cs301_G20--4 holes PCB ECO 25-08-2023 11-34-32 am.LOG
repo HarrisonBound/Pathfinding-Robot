@@ -1,0 +1,5 @@
+Removed Pin From Net: NetName=NetC8_2 Pin=P1-7
+Removed Pin From Net: NetName=NetC9_2 Pin=P1-8
+Added Pin To Net: NetName=NetC9_2 Pin=P1-7
+Added Pin To Net: NetName=NetC8_2 Pin=P1-8
+Added Room: Name=cs301_G20

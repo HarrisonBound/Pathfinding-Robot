@@ -1,0 +1,6 @@
+C:\Users\pgoe855\Documents\GitHub\COMPSYS301\psoc student pack\psoc student pack\psoc_code_base\CS301_Class.cydsn\CS301_Class.cyprj|7b5e8d97-4ea0-4e69-a67c-7d23e4a09307
+C:\Program Files (x86)\Cypress\PSoC Creator\4.2\PSoC Creator\psoc\content\default\CyAnnotationLibrary\CyAnnotationLibrary.cylib\CyAnnotationLibrary.cyprj|f53f654e-6920-4086-90ea-d36a143b9f50
+C:\Users\pgoe855\Documents\PSoC Creator\4.2\Downloads ( 4.2).cylib\Downloads ( 4.2).cyprj|51751476-5b69-45a5-8c89-25759cd05702
+C:\Program Files (x86)\Cypress\PSoC Creator\4.2\PSoC Creator\psoc\content\cycomponentlibraryupdates\CyComponentLibraryUpdates.cylib\CyComponentLibraryUpdates.cyprj|ad33f164-0e0d-4755-80b6-8d0657415588
+C:\Program Files (x86)\Cypress\PSoC Creator\4.2\PSoC Creator\psoc\content\cycomponentlibrary\CyComponentLibrary.cylib\CyComponentLibrary.cyprj|b1eade38-9e9c-4e36-ba2c-1c385849a9eb
+C:\Program Files (x86)\Cypress\PSoC Creator\4.2\PSoC Creator\psoc\content\cyprimitives\CyPrimitives.cylib\CyPrimitives.cyprj|41c453f9-bb0d-47e4-af68-4bb36b36a537

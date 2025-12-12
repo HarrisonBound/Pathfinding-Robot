@@ -1,0 +1,101 @@
+Change Component Comment : Designator=D1 Old Comment=LED_S New Comment=LED
+Change Component Comment : Designator=D2 Old Comment=LED_S New Comment=LED
+Change Component Comment : Designator=D3 Old Comment=LED_S New Comment=LED
+Added Component: Designator=C1(CCAP-5P0)
+Add component (AddParameter): Name = "Value"; Value = "33nF"; VariantName = "[No Variations]"
+Added Component: Designator=C2(CCAP-5P0)
+Add component (AddParameter): Name = "Value"; Value = "22n"; VariantName = "[No Variations]"
+Added Component: Designator=C3(CCAP-5P0)
+Add component (AddParameter): Name = "Value"; Value = "2.2u"; VariantName = "[No Variations]"
+Added Component: Designator=Q1(VEMT3700)
+Added Component: Designator=R1(AXIAL0.4)
+Added Component: Designator=R2(AXIAL0.4)
+Added Component: Designator=R3(AXIAL0.4)
+Added Component: Designator=R4(AXIAL0.4)
+Added Component: Designator=R5(AXIAL0.4)
+Added Component: Designator=R6(AXIAL0.4)
+Added Component: Designator=R7(AXIAL0.4)
+Added Component: Designator=R8(AXIAL0.4)
+Added Component: Designator=R9(AXIAL0.4)
+Added Component: Designator=U1(DIP-14)
+Add component (AddParameter): Name = "Amplifier Type"; Value = "General Purpose"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Base Part Number"; Value = "LM324"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Category"; Value = "Integrated Circuits (ICs)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "https://www.fairchildsemi.com/datasheets/LM/LM2902.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "https://www.fairchildsemi.com/datasheets/LM/LM2902.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Current - Supply"; Value = "1mA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "ON Semiconductor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = "LM324N"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Type"; Value = "Through Hole"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Operating Temperature"; Value = "0°C ~ 70°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Output Type"; Value = "-"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package / Case"; Value = "14-DIP (0.300", 7.62mm)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "Tube"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Status"; Value = "Active"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pricing 1"; Value = "1=0.9, 10=0.775, 100=0.5789, 500=0.45482, 1000=0.35145 (NZD)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RoHS"; Value = "RoHS Compliant"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Slew Rate"; Value = "-"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Stock 1"; Value = "2900"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier 1"; Value = "Digi-Key"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Device Package"; Value = "14-DIP"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part Number 1"; Value = "LM324NFS-ND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage - Supply, Single/Dual (±)"; Value = "3 V ~ 32 V, ±1.5 V ~ 16 V"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND Pin=+5V-3
+Added Pin To Net: NetName=GND Pin=+5V-4
+Added Pin To Net: NetName=GND Pin=5V-3
+Added Pin To Net: NetName=GND Pin=5V-4
+Added Pin To Net: NetName=NetC2_2 Pin=C2-2
+Added Pin To Net: NetName=GND Pin=C3-2
+Added Pin To Net: NetName=NetD1_A Pin=D1-A
+Added Pin To Net: NetName=NetD2_A Pin=D2-A
+Added Pin To Net: NetName=NetD3_A Pin=D3-A
+Added Pin To Net: NetName=5V Pin=Q1-1
+Added Pin To Net: NetName=GND Pin=R1-1
+Added Pin To Net: NetName=NetR2_2 Pin=R2-2
+Added Pin To Net: NetName=NetR2_2 Pin=R3-1
+Added Pin To Net: NetName=GND Pin=R4-1
+Added Pin To Net: NetName=NetR2_2 Pin=R5-1
+Added Pin To Net: NetName=GND Pin=R6-1
+Added Pin To Net: NetName=NetC2_2 Pin=R6-2
+Added Pin To Net: NetName=NetD1_A Pin=R7-1
+Added Pin To Net: NetName=NetD2_A Pin=R8-1
+Added Pin To Net: NetName=NetD3_A Pin=R9-2
+Added Pin To Net: NetName=NetR2_2 Pin=U1-1
+Added Pin To Net: NetName=NetC2_2 Pin=U1-3
+Added Pin To Net: NetName=5V Pin=U1-4
+Added Pin To Net: NetName=GND Pin=U1-11
+Added Pin To Net: NetName=+5V Pin=5V-1
+Added Pin To Net: NetName=+5V Pin=5V-2
+Added Pin To Net: NetName=+5V Pin=+5V-1
+Added Pin To Net: NetName=+5V Pin=+5V-2
+Added Net: Name=+5V
+Added Pin To Net: NetName=NetC1_1 Pin=C1-1
+Added Pin To Net: NetName=NetC1_1 Pin=Q1-2
+Added Pin To Net: NetName=NetC1_1 Pin=R4-2
+Added Net: Name=NetC1_1
+Added Pin To Net: NetName=NetC1_2 Pin=C1-2
+Added Pin To Net: NetName=NetC1_2 Pin=C2-1
+Added Pin To Net: NetName=NetC1_2 Pin=R5-2
+Added Net: Name=NetC1_2
+Added Pin To Net: NetName=NetR1_2 Pin=R1-2
+Added Pin To Net: NetName=NetR1_2 Pin=R2-1
+Added Pin To Net: NetName=NetR1_2 Pin=U1-2
+Added Net: Name=NetR1_2
+Added Pin To Net: NetName=Vo Pin=C3-1
+Added Pin To Net: NetName=Vo Pin=R3-2
+Added Net: Name=Vo
+Added Member To Class: ClassName=cs301_YourGroupNumber--------------- Member=Component C1 33nF
+Added Member To Class: ClassName=cs301_YourGroupNumber--------------- Member=Component C2 22n
+Added Member To Class: ClassName=cs301_YourGroupNumber--------------- Member=Component C3 2.2u
+Added Member To Class: ClassName=cs301_YourGroupNumber--------------- Member=Component Q1 VEMT3700
+Added Member To Class: ClassName=cs301_YourGroupNumber--------------- Member=Component R1 R1k
+Added Member To Class: ClassName=cs301_YourGroupNumber--------------- Member=Component R2 R5k1
+Added Member To Class: ClassName=cs301_YourGroupNumber--------------- Member=Component R3 R100
+Added Member To Class: ClassName=cs301_YourGroupNumber--------------- Member=Component R4 R10k
+Added Member To Class: ClassName=cs301_YourGroupNumber--------------- Member=Component R5 R100k
+Added Member To Class: ClassName=cs301_YourGroupNumber--------------- Member=Component R6 R56k
+Added Member To Class: ClassName=cs301_YourGroupNumber--------------- Member=Component R7 RES2
+Added Member To Class: ClassName=cs301_YourGroupNumber--------------- Member=Component R8 RES2
+Added Member To Class: ClassName=cs301_YourGroupNumber--------------- Member=Component R9 RES2
+Added Member To Class: ClassName=cs301_YourGroupNumber--------------- Member=Component U1 LM324
+Added Room: Name=cs301_YourGroupNumber---------------

@@ -1,0 +1,10 @@
+Added Component: Designator=C19(0805 CAP)
+Add component (AddParameter): Name = "Value"; Value = "100n"; VariantName = "[No Variations]"
+Added Component: Designator=C20(0805 CAP)
+Add component (AddParameter): Name = "Value"; Value = "100n"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=+5V Pin=C19-1
+Added Pin To Net: NetName=GND Pin=C19-2
+Added Pin To Net: NetName=+5V Pin=C20-1
+Added Pin To Net: NetName=GND Pin=C20-2
+Added Member To Class: ClassName=cs301_G20 Member=Component C19 100n
+Added Member To Class: ClassName=cs301_G20 Member=Component C20 100n

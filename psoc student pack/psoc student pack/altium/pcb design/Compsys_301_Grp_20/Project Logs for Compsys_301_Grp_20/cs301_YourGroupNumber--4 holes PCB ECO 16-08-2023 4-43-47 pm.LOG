@@ -1,0 +1,9 @@
+Removed Pin From Net: NetName=NetC11_2 Pin=U1-12
+Removed Pin From Net: NetName=NetR22_2 Pin=U1-13
+Removed Pin From Net: NetName=NetR23_2 Pin=U1-14
+Added Pin To Net: NetName=NetR23_2 Pin=U2-8
+Added Pin To Net: NetName=NetR22_2 Pin=U2-9
+Added Pin To Net: NetName=NetC11_2 Pin=U2-10
+Added Member To Class: ClassName=cs301_YourGroupNumber--------------- Member=Component U1 LM324DR2G
+Added Member To Class: ClassName=cs301_YourGroupNumber--------------- Member=Component U2 LM324DR2G
+Added Room: Name=cs301_YourGroupNumber---------------
